@@ -1,0 +1,6 @@
+run_dir	protein_record	protein_id	register_offset	label
+../results/Palythoa_caribaeorum_registers_v0.2.0	21643	s0014.g448.t1.p1	64	P. caribaeorum - full-length IBAM
+../results/Palythoa_mizigama_registers_v0.2.0	5581	c0105.g007.t1.p1	64	P. mizigama - full-length IBAM
+../results/Palythoa_umbrosa_registers_v0.2.0	20350	c1025.g5.t1.p1	64	P. umbrosa - full-length IBAM
+../results/Palythoa_caribaeorum_registers_v0.2.0	21642	s0014.g447.t1.p1	64	P. caribaeorum - partial homolog
+../results/Palythoa_umbrosa_registers_v0.2.0	6017	c0114.g25.t1.p1	237	P. umbrosa - calretinin-like
