@@ -8,7 +8,7 @@ It combines exact sequence scoring, proteome-wide empirical calibration,
 nonredundant epitope-register reconstruction and comparative residue-level
 visualization.
 
-EPIC was developed within the **IBAM (In Between Actin and Myosin)**
+EPIC was developed within the **C12orf29/IBAM (In Between Actin and Myosin)**
 research project to investigate possible alternative antigens when
 immunoreactivity and sequence-based homology searches appear to disagree.
 The implementation is general-purpose: any canonical amino-acid immunogen
