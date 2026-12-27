@@ -1,0 +1,32 @@
+{
+  "scanner_version": "0.1.0",
+  "script_sha256": "deeaab6feb18caa5beff4355cbdc5585a44d12bc3b69d832b2cb544d1e4b3dff",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "llvmlite": "0.50.0",
+  "benchmark_source": "synthetic uniform amino acids, 600-aa records",
+  "fasta_path": null,
+  "fasta_sha256": null,
+  "immunogen": "YKDQPYLWARLDRKPNKQAEKRFKNFLHS",
+  "seed": 42,
+  "shuffles": 2,
+  "top_per_length": 1000,
+  "residues": 1000000,
+  "proteins": 1667,
+  "threads": 4,
+  "min_length": 5,
+  "max_length": 15,
+  "valid_comparisons": 216882710,
+  "observed_histogram_seconds": 0.42174938400000883,
+  "observed_retention_seconds": 0.3932467260000294,
+  "retained_alignments": 27779,
+  "null_seconds": [
+    0.2947856099999626,
+    0.2643508030000703
+  ],
+  "mean_null_seconds": 0.27956820650001646,
+  "observed_comparisons_per_second": 514245469.5321984,
+  "null_comparisons_per_second": 775777448.7850686,
+  "note": "JIT warm-up excluded; scaling to other proteomes or hardware is approximate."
+}

@@ -1,0 +1,25 @@
+# Python and Numba caches
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+
+# Local environments
+.venv/
+.pytest_cache/
+
+# Biological benchmark outputs
+/results/
+
+# Original distribution archive
+/Operation_Epitope_v0.1.0.zip
+
+# Redundant original scanner
+/epitope_scanner.py
+
+# Local research session notes
+/Session_summary_*.md
+
+# Temporary files
+*.tmp
+*.swp

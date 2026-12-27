@@ -1,0 +1,20 @@
+>embedded full exact immunogen with flanks
+GGYKDQPYLWARLDRKPNKQAEKRFKNFLHSVV
+>n_terminal exact 5-mer
+YKDQPAAAA
+>c_terminal exact 15-mer
+GGYKDQPYLWARLDRKP
+>conservative K to R at position 2; exact identity 4/5
+YRDQP
+>barrier no window can span X
+YKDXQPYL
+>duplicate first record
+YKDQP
+>duplicate second record
+YKDQP
+>short four residues
+YKDQ
+>boundary_left
+YKD
+>boundary_right
+QP

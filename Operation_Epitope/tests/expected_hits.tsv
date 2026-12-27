@@ -1,0 +1,7 @@
+protein_record	protein_id	target_start	target_end	immunogen_start	immunogen_end	window_length	identity_count	blosum62_raw	lcim
+1	embedded	3	7	1	5	5	5	30	5
+2	n_terminal	1	5	1	5	5	5	30	5
+3	c_terminal	3	17	1	15	15	15	88	15
+4	conservative	1	5	1	5	5	4	27	3
+6	duplicate	1	5	1	5	5	5	30	5
+7	duplicate	1	5	1	5	5	5	30	5

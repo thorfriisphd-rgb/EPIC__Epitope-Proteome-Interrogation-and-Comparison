@@ -1,0 +1,15 @@
+test_annotation_ranks_and_p (__main__.validate.<locals>.Validation.test_annotation_ranks_and_p) ... ok
+test_boundaries_ambiguities_duplicates_ties (__main__.validate.<locals>.Validation.test_boundaries_ambiguities_duplicates_ties) ... ok
+test_fasta_parser (__main__.validate.<locals>.Validation.test_fasta_parser) ... ok
+test_immunogen_all_windows_and_coordinates (__main__.validate.<locals>.Validation.test_immunogen_all_windows_and_coordinates) ... ok
+test_known_scores_and_motifs (__main__.validate.<locals>.Validation.test_known_scores_and_motifs) ... ok
+test_matrix (__main__.validate.<locals>.Validation.test_matrix) ... ok
+test_null_and_empirical_statistics (__main__.validate.<locals>.Validation.test_null_and_empirical_statistics) ... ok
+test_parallel_determinism (__main__.validate.<locals>.Validation.test_parallel_determinism) ... ok
+test_randomized_exactness (__main__.validate.<locals>.Validation.test_randomized_exactness) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.460s
+
+OK
+PASS: 9 validation tests | exact exhaustive equivalence, top-K and null maxima

@@ -1,0 +1,253 @@
+{
+  "manifest_version": "1.0",
+  "scanner_version": "0.1.0",
+  "audit_status": "PASS",
+  "analytical_parameters": {
+    "scanner_version": "0.1.0",
+    "script_sha256": "deeaab6feb18caa5beff4355cbdc5585a44d12bc3b69d832b2cb544d1e4b3dff",
+    "immunogen": "YKDQPYLWARLDRKPNKQAEKRFKNFLHS",
+    "min_length": 5,
+    "max_length": 15,
+    "shuffles": 100,
+    "random_seed": 42,
+    "rng": "numpy.random.Generator(numpy.random.PCG64); independent permutations with replacement",
+    "top_per_length_per_metric": 1000,
+    "matrix": "BLOSUM62 canonical 20x20",
+    "matrix_order": "ARNDCQEGHILKMFPSTWYV",
+    "matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+    "matrix_dtype": "int8",
+    "coordinate_system": "1-based inclusive; protein_record is FASTA order",
+    "noncanonical_policy": "exclude windows crossing any noncanonical residue; strip one terminal * per record",
+    "duplicate_id_policy": "preserve separate records",
+    "retention_order": "descending stratum score; ties ascending protein_record,target_start,immunogen_start",
+    "empirical_null": "proteome-wide maximum per shuffle, window length and metric",
+    "family_adjustment": "Holm on observed stratum maxima; Bonferroni bound on individual hit probabilities",
+    "number_of_tested_strata": 33
+  },
+  "datasets": [
+    {
+      "taxon": "Actinia_tenebrosa",
+      "dataset_label": "GCF_029948245.1",
+      "fasta_filename": "protein.faa",
+      "fasta_sha256": "732d6e52e7e40be5055b4676f707c2ec9bca00e283bec243c7a915fa95c3de8d",
+      "fasta_size_bytes": 23233762,
+      "protein_count": 33784,
+      "residue_count": 20399584,
+      "valid_comparisons": 4424331743,
+      "retained_alignments": 27845,
+      "retained_proteins": 4364,
+      "elapsed_seconds": 970.411259687,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "1d008641e2f498ba556f4cf51a471b0bdf24bbff3c2dc5d1b3b892163c37b01b",
+        "null_maxima.tsv": "5f9da2754b753244d8e090a61611fba8de358b845ad7059d127f274051508796",
+        "observed_maxima.tsv": "07e13c1f53fb59a619db6abd29276f23a11f635125ce4f62fbcc43cec0bf607c",
+        "protein_summary.tsv": "baea8bcf5169ac7b09b88d9e01f1ce3ac53583edf4410957ec987d66d12f9c11",
+        "retention.tsv": "687f224dd1a1357aec5d3eee6b2bcf4a1c691c6b0cdb037f899081e8cce5f673",
+        "score_histograms.tsv": "85a8df6ec15b7980b77c3bbf14acb394ae1e34210caf9c2f9c84654ae40ded14",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "7a9368deb632c3833a4f81bdb30a946267c882b4191e3e68c6038276bd72eb4d"
+      }
+    },
+    {
+      "taxon": "Homo_sapiens",
+      "dataset_label": "GCF_000001405.40",
+      "fasta_filename": "Homo_sapiens_GCF_000001405.40.faa.gz",
+      "fasta_sha256": "06a7a492f8d435466fbd50ddfc219ed55399a9c1651150e8cb1d8e48cdd0930b",
+      "fasta_size_bytes": 28511388,
+      "protein_count": 137108,
+      "residue_count": 94949213,
+      "valid_comparisons": 20632259826,
+      "retained_alignments": 26573,
+      "retained_proteins": 4805,
+      "elapsed_seconds": 4076.3374547830026,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "c2aeb89c4d1cac649b0ab1493b23dfe56b99340b89ddd974d86d5963685c925f",
+        "null_maxima.tsv": "619b46f99a88247731d4972969c7efb2362dd2dd978ea9d298dd9d8828912f98",
+        "observed_maxima.tsv": "cc8a34bcfcb5743ba5ee707d16a67bf6e9cc337ab81b686b5011455a785613cb",
+        "protein_summary.tsv": "436cd8aeed23112bf2a872c4efa484b3a08bfd31d6e3843877111fc536e746d1",
+        "retention.tsv": "548e051fa019ed0ac5ca449d2e4a0546e4bec4b044c7da61813e2e48c427a6d7",
+        "score_histograms.tsv": "8fafd4b3845c18a052354b4b932d13896fc0dac1f9962c3f72134d7e3ce0c89f",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "ac1871bc4f1c5d6e53a82d477512bf482a41659475caba7869dd814addad331d"
+      }
+    },
+    {
+      "taxon": "Hydra_vulgaris",
+      "dataset_label": "GCF_037890685.1",
+      "fasta_filename": "Hydra_vulgaris_GCF_037890685.1.faa.gz",
+      "fasta_sha256": "f34f15f7ad4d5525d7b103c9a7d845968a426a5b395809e687f14fcbbe749fff",
+      "fasta_size_bytes": 8999425,
+      "protein_count": 34763,
+      "residue_count": 20570180,
+      "valid_comparisons": 4460267689,
+      "retained_alignments": 27738,
+      "retained_proteins": 4220,
+      "elapsed_seconds": 877.5509110120038,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "7494cffd6c0c6bf75f762a0ba618accc8e059b14c8e688d4be52604d2da92eb9",
+        "null_maxima.tsv": "7c48e9f054dc808d1af7b96e815b40ce662cbddee3a9bb5e3bc5f50bcec46f58",
+        "observed_maxima.tsv": "a869dbb3e5970d5802153a26273c5425899f34c5772343e51b3e8e5faa254c0e",
+        "protein_summary.tsv": "3d831dd1622582f5466c48a78d831007220b5fc0dc3fb15f10eb4fbafa9b3874",
+        "retention.tsv": "c92124485e847f66ca3f84b3319fc1e9f93159963b0327d5633babc55a41afeb",
+        "score_histograms.tsv": "d9a5637c401b75c560ee4d8cc81f1c43367e1b96bba616588a0a6f0842e16075",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "adf3af65f75c87a20d6e1083e59c8885fab8b9dbb6df0e0b92991ef4d8461b33"
+      }
+    },
+    {
+      "taxon": "Hydractinia_symbiolongicarpus",
+      "dataset_label": "GCF_029227915.1",
+      "fasta_filename": "Hydractinia_symbiolongicarpus_GCF_029227915.1.faa.gz",
+      "fasta_sha256": "0017f47de371ab93a73d196767e14ac8797859ca7177e513f4803c56d62e81ad",
+      "fasta_size_bytes": 7460709,
+      "protein_count": 28497,
+      "residue_count": 17203384,
+      "valid_comparisons": 3731261566,
+      "retained_alignments": 27775,
+      "retained_proteins": 4168,
+      "elapsed_seconds": 745.1025219069998,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "9bf31cd6a9438aac57dbb9e0a0c50c40089a1d3af37536466bef31d502c2052d",
+        "null_maxima.tsv": "6ce6e812176ea448d5d56122f4b28ddb390e1ccf7be380f5c38e6266e33f193d",
+        "observed_maxima.tsv": "3214a818a38bcdcbc50f091b4c4743c5d23bb980de289b245769d3b9e197bde0",
+        "protein_summary.tsv": "36ce0692c69f0c3369b31c3e4d1e7efcdbaac113325987e3413ddf868850dda7",
+        "retention.tsv": "99eca01e09ffed0c213d62c6dfc03ec7485a62b5b9a8c752fa1b9b686995c04b",
+        "score_histograms.tsv": "4c2141d5adeeefdfd3c44323b4d5d493472a1edb5e777c2ed1d1c7a5ce1fead8",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "4a61a46d742b40163f4c8bd33eaaeb901861d367d7bbd786636a0516956fba3e"
+      }
+    },
+    {
+      "taxon": "Palythoa_caribaeorum",
+      "dataset_label": "Palythoa_caribaeorum_Zenodo_19061252",
+      "fasta_filename": "pcar.protein.fa",
+      "fasta_sha256": "6b29997cc4be08b0f5b0cc80b6af15720d3a7668342f965bcdbfd6cbed59b49e",
+      "fasta_size_bytes": 11019276,
+      "protein_count": 24067,
+      "residue_count": 10375309,
+      "valid_comparisons": 2237525290,
+      "retained_alignments": 27288,
+      "retained_proteins": 3760,
+      "elapsed_seconds": 416.1739300879999,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "b86c21231f5455d2b3ffc3710822ea9063212d17dba67a2bff7b29ea66b1f493",
+        "null_maxima.tsv": "5718ab9a4b196ef9766da136b68140b76c3153b403dd75eeda2afd961137bde4",
+        "observed_maxima.tsv": "792e52e57f36f857d3e77dac59c9abafff7ea25d777f18187fde0bcfd2287100",
+        "protein_summary.tsv": "85421c64bdfc235f833414a468dfe4454cbae428301ac5757832544b7aad5e09",
+        "retention.tsv": "b747b31cfa8b46d35653675502f93d8f7f001c0f849cec4f36e87b0c63939749",
+        "score_histograms.tsv": "fb6f074a6cd7fe250010c3dfac3cdcc0d48b3a5084d3874709dfacecbbd11954",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "43452a0491e539277bcbe29e4133c74d8d609c9d6108f6bdf01b9154ce31293d"
+      }
+    },
+    {
+      "taxon": "Palythoa_mizigama",
+      "dataset_label": "Palythoa_mizigama_Zenodo_19061252",
+      "fasta_filename": "pmiz.protein.fa",
+      "fasta_sha256": "5e65cd6d25ca887c17d67f1528490636066bd63a2c5153ce0e208c31899f15c4",
+      "fasta_size_bytes": 14917897,
+      "protein_count": 29835,
+      "residue_count": 14101675,
+      "valid_comparisons": 3046577050,
+      "retained_alignments": 27493,
+      "retained_proteins": 3889,
+      "elapsed_seconds": 585.7426631629933,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "701c98badb391a1c31548cf283de53bbfa654daf97270a51565d69c19668f6d2",
+        "null_maxima.tsv": "4edb6e209d89951386d4dada3bd9e0365d279a1b3f5a7eb4f95af4c2d128b969",
+        "observed_maxima.tsv": "5ed67ccd4b0b6bb0830978f02346f8499c864a714aa7d9eca6ee63ba1ecc684d",
+        "protein_summary.tsv": "dfb2ea5feeaf8fcd802ce9590ae8e8c7d390aee684593570d54bfb53c03e8ced",
+        "retention.tsv": "999b1f86d28d0ebb7b3ef837bd2a2cc00dee6fd496e90dfd13ab027b0bf5e73b",
+        "score_histograms.tsv": "eea206ebabc12b3679985e8167e494febe5919678080bd0c500652ffcfb6a656",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "4f1be06eb82a0527225877613be36ce3c94ee0b119f74424f48bafe576418867"
+      }
+    },
+    {
+      "taxon": "Palythoa_umbrosa",
+      "dataset_label": "Palythoa_umbrosa_Zenodo_19061252",
+      "fasta_filename": "pumb.protein.fa",
+      "fasta_sha256": "fe4bb3e539a2cf6c6d5210918887e9325185309a71acdb797db0ca9ef098a0e3",
+      "fasta_size_bytes": 12259860,
+      "protein_count": 25096,
+      "residue_count": 11615701,
+      "valid_comparisons": 2508524700,
+      "retained_alignments": 27453,
+      "retained_proteins": 3750,
+      "elapsed_seconds": 487.6240043050202,
+      "environment": {
+        "python": "3.12.16",
+        "numpy": "2.5.5",
+        "numba": "0.68.1",
+        "llvmlite": "0.50.0",
+        "numba_threading_layer": "omp",
+        "threads": 4,
+        "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+      },
+      "scientific_output_sha256": {
+        "epitope_hits.tsv": "2294e6da6d8f27a5f59faf9f1d2201a196ecb95d0239efb45e44cec56dbb3f02",
+        "null_maxima.tsv": "a3a703d33500722793f7bb36601c2eae98d8fa87107b46f173c4c638a8ad02bc",
+        "observed_maxima.tsv": "b8e38a162a96ba7a8a1936e1b38f4e78dec7d73c08aa0a85be8a4eb76234ece8",
+        "protein_summary.tsv": "7cbea00e141add57129765bb91cba4bae5f2b4928e114694bddeb1ade4b86baa",
+        "retention.tsv": "50e773937f2469c50f3c97aa3a883d1d36455d572c5fae14954ba6c2e78bfe55",
+        "score_histograms.tsv": "17f47fc0a407955d932cec756a9c428a1cc59d84e63a2d34d044ead966484c20",
+        "shuffled_immunogens.tsv": "6b3e18e56754f186ec003ee87928af2593c32e756a1539ec138afcdd6d8ea267",
+        "window_counts.tsv": "600516f2c02dc40412ae8e68ec44988f5798732a89178fdaf1190ce55aac4ecf"
+      }
+    }
+  ]
+}
