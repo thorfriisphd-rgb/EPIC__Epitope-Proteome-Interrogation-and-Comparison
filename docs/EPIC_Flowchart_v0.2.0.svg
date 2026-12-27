@@ -1,0 +1,510 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1900" viewBox="0 0 1200 1900" role="img" aria-labelledby="title desc">
+<title id="title">EPIC — Epitope Proteome Interrogation and Comparison</title><desc id="desc">Six-stage scientific workflow: sequence inputs, exhaustive ungapped comparisons, stratum-wise retention, permutation calibration, descriptive register reconstruction, and comparative SVG plots. Includes audited seven-proteome totals and limitations.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#173D5D"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="37" y="64" font-family="Noto Sans, sans-serif" font-size="55" font-weight="700" fill="#173D5D" text-anchor="start">EPIC</text>
+<text x="194" y="62" font-family="Noto Sans, sans-serif" font-size="32" font-weight="700" fill="#173D5D" text-anchor="start">Epitope Proteome Interrogation and Comparison</text>
+<text x="38" y="101" font-family="Noto Sans, sans-serif" font-size="20" font-weight="400" fill="#526777" text-anchor="start">Exhaustive ungapped sequence search  •  Empirical calibration  •  Comparative register fingerprints</text>
+<rect x="982" y="78" width="181" height="28" rx="6" fill="#E8EFF5" stroke="none" stroke-width="1"/>
+<text x="1072.5" y="97" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="middle">v0.2.0 workflow</text>
+<rect x="25" y="124" width="1150" height="185" rx="14" fill="#F0F6FA" stroke="#173D5D" stroke-width="1.7"/>
+<circle cx="57" cy="155" r="21" fill="#173D5D" stroke="none"/>
+<text x="57" y="163" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">1</text>
+<text x="91" y="164" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#173D5D" text-anchor="start">Sequence inputs and eligible windows</text>
+<rect x="45" y="176" width="545" height="106" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<rect x="607" y="176" width="548" height="106" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<text x="61" y="199" font-family="Noto Sans, sans-serif" font-size="19" font-weight="700" fill="#173D5D" text-anchor="start">Immunogen sequence</text>
+<rect x="62" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="76.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">K</text>
+<rect x="95" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="109.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">D</text>
+<rect x="128" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="142.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">L</text>
+<rect x="161" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="175.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">W</text>
+<rect x="194" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="208.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">A</text>
+<rect x="227" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="241.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">R</text>
+<rect x="260" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="274.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">K</text>
+<rect x="293" y="211" width="29" height="27" rx="4" fill="#D8E8F2" stroke="none" stroke-width="1"/>
+<text x="307.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">N</text>
+<rect x="326" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="340.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">Q</text>
+<rect x="359" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="373.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">E</text>
+<rect x="392" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="406.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">F</text>
+<rect x="425" y="211" width="29" height="27" rx="4" fill="#E9EFF3" stroke="none" stroke-width="1"/>
+<text x="439.5" y="230.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="#173D5D" text-anchor="middle">S</text>
+<line x1="128" y1="245" x2="323" y2="245" stroke="#397FA9" stroke-width="2.5"/>
+<line x1="128" y1="240" x2="128" y2="245" stroke="#397FA9" stroke-width="2"/>
+<line x1="323" y1="240" x2="323" y2="245" stroke="#397FA9" stroke-width="2"/>
+<text x="62" y="268" font-family="Noto Sans, sans-serif" font-size="16" font-weight="400" fill="#526777" text-anchor="start">All positional windows; default length k = 5–15</text>
+<text x="623" y="199" font-family="Noto Sans, sans-serif" font-size="19" font-weight="700" fill="#173D5D" text-anchor="start">Protein FASTA (whole proteome)</text>
+<text x="623" y="223" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">1</text>
+<rect x="649" y="214" width="354" height="10" rx="4" fill="#B9D7E4" stroke="none" stroke-width="1"/>
+<text x="623" y="238" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">2</text>
+<rect x="649" y="229" width="129" height="10" rx="4" fill="#B9D7E4" stroke="none" stroke-width="1"/>
+<rect x="783" y="229" width="15" height="10" rx="2" fill="#E7C58C" stroke="none" stroke-width="1"/>
+<text x="790.5" y="238" font-family="Noto Sans, sans-serif" font-size="10" font-weight="700" fill="#664300" text-anchor="middle">X</text>
+<rect x="803" y="229" width="146" height="10" rx="4" fill="#B9D7E4" stroke="none" stroke-width="1"/>
+<text x="623" y="253" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">3</text>
+<rect x="649" y="244" width="400" height="10" rx="4" fill="#B9D7E4" stroke="none" stroke-width="1"/>
+<text x="623" y="268" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">No windows cross protein boundaries or noncanonical residues.</text>
+<text x="47" y="300" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="start">Default 29-aa immunogen: 220 positional windows across 11 lengths.  FASTA and parameters recorded.</text>
+<path d="M 600 310 L 600 327" fill="none" stroke="#173D5D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="25" y="329" width="1150" height="216" rx="14" fill="#F0F8F6" stroke="#117D70" stroke-width="1.7"/>
+<circle cx="57" cy="360" r="21" fill="#117D70" stroke="none"/>
+<text x="57" y="368" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">2</text>
+<text x="91" y="369" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#117D70" text-anchor="start">Exhaustive ungapped sequence comparisons</text>
+<rect x="45" y="382" width="502" height="144" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<rect x="565" y="382" width="590" height="144" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<text x="62" y="406" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#117D70" text-anchor="start">Schematic 6-residue comparison</text>
+<text x="62" y="440" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#526777" text-anchor="start">Query</text>
+<text x="62" y="472" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#526777" text-anchor="start">Target</text>
+<rect x="141" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="159.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="141" y="449" width="36" height="29" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="159.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">K</text>
+<text x="159" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+5</text>
+<rect x="184" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="202.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">D</text>
+<rect x="184" y="449" width="36" height="29" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="202.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">E</text>
+<text x="202" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+2</text>
+<rect x="227" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="245.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">L</text>
+<rect x="227" y="449" width="36" height="29" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="245.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">L</text>
+<text x="245" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+4</text>
+<rect x="270" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="288.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">W</text>
+<rect x="270" y="449" width="36" height="29" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="288.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">W</text>
+<text x="288" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+11</text>
+<rect x="313" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="331.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="313" y="449" width="36" height="29" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="331.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="331" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+4</text>
+<rect x="356" y="417" width="36" height="29" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="374.0" y="437.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">R</text>
+<rect x="356" y="449" width="36" height="29" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="374.0" y="469.96" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="white" text-anchor="middle">K</text>
+<text x="374" y="499" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">+2</text>
+<text x="62" y="499" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start">BLOSUM62</text>
+<text x="62" y="518" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start" font-style="italic">Illustrative sequence only</text>
+<text x="582" y="406" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#117D70" text-anchor="start">Three separate scoring channels</text>
+<rect x="582" y="420" width="173" height="82" rx="7" fill="#E8F4F1" stroke="#BEDDD5" stroke-width="0.8"/>
+<text x="668.5" y="453" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" fill="#117D70" text-anchor="middle">4/6</text>
+<text x="668.5" y="477" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#18354A" text-anchor="middle">Identity</text>
+<text x="668.5" y="494" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">Exact matches</text>
+<rect x="769" y="420" width="173" height="82" rx="7" fill="#E8F4F1" stroke="#BEDDD5" stroke-width="0.8"/>
+<text x="855.5" y="453" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" fill="#117D70" text-anchor="middle">+28</text>
+<text x="855.5" y="477" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#18354A" text-anchor="middle">BLOSUM62</text>
+<text x="855.5" y="494" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">Raw sum</text>
+<rect x="956" y="420" width="173" height="82" rx="7" fill="#E8F4F1" stroke="#BEDDD5" stroke-width="0.8"/>
+<text x="1042.5" y="453" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" fill="#117D70" text-anchor="middle">3</text>
+<text x="1042.5" y="477" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#18354A" text-anchor="middle">LCIM</text>
+<text x="1042.5" y="494" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">Longest exact run</text>
+<text x="582" y="519" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">NumPy encoding + Numba parallel kernel; no seed filtering.</text>
+<path d="M 600 546 L 600 563" fill="none" stroke="#173D5D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="25" y="565" width="1150" height="197" rx="14" fill="#F0F6FA" stroke="#173D5D" stroke-width="1.7"/>
+<circle cx="57" cy="596" r="21" fill="#173D5D" stroke="none"/>
+<text x="57" y="604" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">3</text>
+<text x="91" y="605" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#173D5D" text-anchor="start">Stratum-wise ranking and bounded retention</text>
+<rect x="45" y="617" width="490" height="126" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<rect x="552" y="617" width="603" height="126" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<text x="61" y="640" font-family="Noto Sans, sans-serif" font-size="19" font-weight="700" fill="#173D5D" text-anchor="start">Default: 11 lengths × 3 metrics = 33 strata</text>
+<text x="178" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">5</text>
+<text x="209" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">6</text>
+<text x="240" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">7</text>
+<text x="271" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">8</text>
+<text x="302" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">9</text>
+<text x="333" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">10</text>
+<text x="364" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">11</text>
+<text x="395" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">12</text>
+<text x="426" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">13</text>
+<text x="457" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">14</text>
+<text x="488" y="661" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">15</text>
+<text x="61" y="681" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#18354A" text-anchor="start">Identity</text>
+<rect x="165" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="196" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="227" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="258" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="289" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="320" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="351" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="382" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="413" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="444" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<rect x="475" y="669" width="26" height="16" rx="3" fill="#A9D5C8" stroke="none" stroke-width="1"/>
+<text x="61" y="702" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#18354A" text-anchor="start">BLOSUM62</text>
+<rect x="165" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="196" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="227" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="258" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="289" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="320" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="351" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="382" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="413" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="444" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<rect x="475" y="690" width="26" height="16" rx="3" fill="#B5D4E6" stroke="none" stroke-width="1"/>
+<text x="61" y="723" font-family="Noto Sans, sans-serif" font-size="13" font-weight="700" fill="#18354A" text-anchor="start">LCIM</text>
+<rect x="165" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="196" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="227" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="258" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="289" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="320" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="351" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="382" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="413" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="444" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<rect x="475" y="711" width="26" height="16" rx="3" fill="#BBCADD" stroke="none" stroke-width="1"/>
+<text x="569" y="640" font-family="Noto Sans, sans-serif" font-size="19" font-weight="700" fill="#173D5D" text-anchor="start">Observed proteome scan</text>
+<rect x="568" y="653" width="170" height="68" rx="6" fill="#E9F0F6" stroke="#C0D1DD" stroke-width="0.7"/>
+<text x="653" y="675" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="middle">Histograms</text>
+<text x="653" y="699" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">All valid scores</text>
+<path d="M 739 687 L 753 687" fill="none" stroke="#173D5D" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="755" y="653" width="170" height="68" rx="6" fill="#E9F0F6" stroke="#C0D1DD" stroke-width="0.7"/>
+<text x="840" y="675" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="middle">Top K / stratum</text>
+<text x="840" y="699" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">Exact cutoff, tie quota</text>
+<path d="M 926 687 L 940 687" fill="none" stroke="#173D5D" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="942" y="653" width="170" height="68" rx="6" fill="#E9F0F6" stroke="#C0D1DD" stroke-width="0.7"/>
+<text x="1027" y="675" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="middle">Deduplicated union</text>
+<text x="1027" y="699" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">Record + coordinates</text>
+<text x="568" y="737" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#526777" text-anchor="start">Default K = 1,000; deterministic ties. No composite score.</text>
+<path d="M 600 763 L 600 780" fill="none" stroke="#173D5D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="25" y="782" width="1150" height="264" rx="14" fill="#F7F3FA" stroke="#654B89" stroke-width="1.7"/>
+<circle cx="57" cy="813" r="21" fill="#654B89" stroke="none"/>
+<text x="57" y="821" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">4</text>
+<text x="91" y="822" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#654B89" text-anchor="start">Empirical null calibration and multiple testing</text>
+<rect x="45" y="835" width="540" height="190" rx="9" fill="#FFFFFF" stroke="#D7CDE2" stroke-width="1"/>
+<rect x="602" y="835" width="553" height="190" rx="9" fill="#FFFFFF" stroke="#D7CDE2" stroke-width="1"/>
+<text x="62" y="860" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#654B89" text-anchor="start">Composition-preserving full-immunogen permutations</text>
+<text x="62" y="891" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#526777" text-anchor="start">Original</text>
+<rect x="157" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="171.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">K</text>
+<rect x="189" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="203.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">D</text>
+<rect x="221" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="235.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">L</text>
+<rect x="253" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="267.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">W</text>
+<rect x="285" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="299.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">A</text>
+<rect x="317" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="331.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">R</text>
+<rect x="349" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="363.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">K</text>
+<rect x="381" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="395.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">N</text>
+<rect x="413" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="427.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">Q</text>
+<rect x="445" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="459.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">E</text>
+<rect x="477" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="491.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">F</text>
+<rect x="509" y="872" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="523.5" y="890.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">S</text>
+<text x="62" y="924" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#526777" text-anchor="start">Shuffled</text>
+<rect x="157" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="171.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">Q</text>
+<rect x="189" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="203.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">W</text>
+<rect x="221" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="235.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">K</text>
+<rect x="253" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="267.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">S</text>
+<rect x="285" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="299.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">E</text>
+<rect x="317" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="331.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">N</text>
+<rect x="349" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="363.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">D</text>
+<rect x="381" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="395.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">A</text>
+<rect x="413" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="427.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">R</text>
+<rect x="445" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="459.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">F</text>
+<rect x="477" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="491.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">L</text>
+<rect x="509" y="905" width="29" height="26" rx="4" fill="#EDE4F3" stroke="none" stroke-width="1"/>
+<text x="523.5" y="923.44" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" fill="#654B89" text-anchor="middle">K</text>
+<text x="303" y="947" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start">Same amino-acid composition</text>
+<path d="M 282 939 L 282 957" fill="none" stroke="#173D5D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="62" y="958" width="506" height="50" rx="6" fill="#F0E8F6" stroke="none" stroke-width="1"/>
+<text x="315" y="979" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#654B89" text-anchor="middle">Repeat B times using the same exhaustive search</text>
+<text x="315" y="997" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#18354A" text-anchor="middle">Save the proteome-wide maximum for each stratum</text>
+<text x="620" y="861" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#654B89" text-anchor="start">Maximum-statistic empirical probability</text>
+<rect x="620" y="872" width="517" height="44" rx="6" fill="#F1EAF6" stroke="none" stroke-width="1"/>
+<text x="878" y="900" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#654B89" text-anchor="middle">p = (1 + number of null maxima ≥ s) / (B + 1)</text>
+<text x="620" y="937" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#654B89" text-anchor="start">Holm</text>
+<text x="738" y="937" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">Adjusted p for observed stratum maxima</text>
+<text x="620" y="962" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#654B89" text-anchor="start">Bonferroni</text>
+<text x="738" y="962" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">Conservative family bounds for retained hits</text>
+<text x="620" y="989" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">B = 100: exploratory resolution; p ≥ 1/101.</text>
+<text x="620" y="1010" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">Adjustment is within a single proteome run.</text>
+<text x="50" y="1037" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#654B89" text-anchor="start">Observed and null data remain traceable via TSV outputs, full shuffled sequences, seed and metadata.</text>
+<path d="M 600 1047 L 600 1064" fill="none" stroke="#173D5D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="25" y="1066" width="1150" height="250" rx="14" fill="#F0F8F6" stroke="#117D70" stroke-width="1.7"/>
+<circle cx="57" cy="1097" r="21" fill="#117D70" stroke="none"/>
+<text x="57" y="1105" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">5</text>
+<text x="91" y="1106" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#117D70" text-anchor="start">Reconstruct nonredundant epitope registers</text>
+<rect x="45" y="1118" width="633" height="179" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<rect x="695" y="1118" width="460" height="179" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<text x="61" y="1142" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#117D70" text-anchor="start">Group retained windows by FASTA record + offset</text>
+<text x="61" y="1165" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">Example offset = target start − immunogen start = +20</text>
+<text x="61" y="1188" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#526777" text-anchor="start">Query position</text>
+<text x="215" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">1</text>
+<text x="250" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">2</text>
+<text x="285" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">3</text>
+<text x="320" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">4</text>
+<text x="355" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">5</text>
+<text x="390" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">6</text>
+<text x="425" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">7</text>
+<text x="460" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">8</text>
+<text x="495" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">9</text>
+<text x="530" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">10</text>
+<text x="565" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">11</text>
+<text x="600" y="1188" font-family="Noto Sans, sans-serif" font-size="12" font-weight="700" fill="#526777" text-anchor="middle">12</text>
+<text x="61" y="1208" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#526777" text-anchor="start">Window 1</text>
+<rect x="200" y="1196" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="235" y="1196" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="270" y="1196" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="305" y="1196" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="340" y="1196" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="375" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="410" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="445" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="480" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="515" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="550" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="585" y="1196" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<text x="61" y="1230" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#526777" text-anchor="start">Window 2</text>
+<rect x="200" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="235" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="270" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="305" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="340" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="375" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="410" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="445" y="1218" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="480" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="515" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="550" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="585" y="1218" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<text x="61" y="1252" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#526777" text-anchor="start">Window 3</text>
+<rect x="200" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="235" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="270" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="305" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="340" y="1240" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="375" y="1240" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="410" y="1240" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="445" y="1240" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="480" y="1240" width="30" height="16" rx="3" fill="#8FC6B8" stroke="none" stroke-width="1"/>
+<rect x="515" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="550" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<rect x="585" y="1240" width="30" height="16" rx="3" fill="#F0F4F3" stroke="none" stroke-width="1"/>
+<text x="61" y="1277" font-family="Noto Sans, sans-serif" font-size="14" font-weight="700" fill="#117D70" text-anchor="start">Union coverage</text>
+<rect x="200" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="235" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="270" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="305" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="340" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="375" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="410" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="445" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="480" y="1265" width="30" height="16" rx="3" fill="#117D70" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="515" y="1265" width="30" height="16" rx="3" fill="#FFFFFF" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="550" y="1265" width="30" height="16" rx="3" fill="#FFFFFF" stroke="#C3D6D0" stroke-width="0.7"/>
+<rect x="585" y="1265" width="30" height="16" rx="3" fill="#FFFFFF" stroke="#C3D6D0" stroke-width="0.7"/>
+<text x="61" y="1293" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">One register; 3 retained windows; 9/12 covered positions.</text>
+<text x="711" y="1142" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#117D70" text-anchor="start">Residue-resolved reconstruction</text>
+<text x="711" y="1167" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">• Recover full ungapped projected register.</text>
+<text x="711" y="1191" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">• Count each covered residue pair once.</text>
+<text x="711" y="1215" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">• Separate coverage, scorability and similarity.</text>
+<text x="711" y="1239" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">• Report support, full/covered scores and LCIM.</text>
+<rect x="711" y="1257" width="12" height="15" rx="2" fill="#DBE5E9" stroke="#A6B9C3" stroke-width="0.6"/>
+<line x1="714" y1="1263" x2="720" y2="1263" stroke="#728B99" stroke-width="1"/>
+<line x1="714" y1="1266" x2="720" y2="1266" stroke="#728B99" stroke-width="1"/>
+<text x="731" y="1270" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#526777" text-anchor="start">register_summary.tsv</text>
+<rect x="711" y="1277" width="12" height="15" rx="2" fill="#DBE5E9" stroke="#A6B9C3" stroke-width="0.6"/>
+<line x1="714" y1="1283" x2="720" y2="1283" stroke="#728B99" stroke-width="1"/>
+<line x1="714" y1="1286" x2="720" y2="1286" stroke="#728B99" stroke-width="1"/>
+<text x="731" y="1290" font-family="DejaVu Sans Mono, monospace" font-size="14" font-weight="400" fill="#526777" text-anchor="start">register_residues.tsv</text>
+<text x="50" y="1308" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#117D70" text-anchor="start">Descriptive reconstruction of the retained top-K union; no new register-level p-values or ranking.</text>
+<path d="M 600 1317 L 600 1334" fill="none" stroke="#173D5D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="25" y="1336" width="1150" height="295" rx="14" fill="#F0F6FA" stroke="#173D5D" stroke-width="1.7"/>
+<circle cx="57" cy="1367" r="21" fill="#173D5D" stroke="none"/>
+<text x="57" y="1375" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" fill="white" text-anchor="middle">6</text>
+<text x="91" y="1376" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700" fill="#173D5D" text-anchor="start">Compare register fingerprints across candidates</text>
+<rect x="45" y="1388" width="755" height="211" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<rect x="817" y="1388" width="338" height="211" rx="9" fill="#FFFFFF" stroke="#C9D9DE" stroke-width="1"/>
+<text x="61" y="1412" font-family="Noto Sans, sans-serif" font-size="18" font-weight="700" fill="#173D5D" text-anchor="start">Illustrative register fingerprints</text>
+<rect x="61" y="1421" width="13" height="13" rx="2" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="80" y="1433" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start">Identity</text>
+<rect x="202" y="1421" width="13" height="13" rx="2" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="221" y="1433" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start">Positive substitution</text>
+<rect x="428" y="1421" width="13" height="13" rx="2" fill="#D5DBDF" stroke="none" stroke-width="1"/>
+<text x="447" y="1433" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="start">Other substitution</text>
+<text x="61" y="1460" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="start">Immunogen</text>
+<rect x="205" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="223.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="250" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="268.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">D</text>
+<rect x="295" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="313.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">L</text>
+<rect x="340" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="358.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">W</text>
+<rect x="385" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="403.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="430" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="448.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">R</text>
+<rect x="475" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="493.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="520" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="538.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">N</text>
+<rect x="565" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="583.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">Q</text>
+<rect x="610" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="628.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">E</text>
+<rect x="655" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="673.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">F</text>
+<rect x="700" y="1440" width="36" height="27" rx="4" fill="#173D5D" stroke="none" stroke-width="1"/>
+<text x="718.0" y="1459.28" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700" fill="white" text-anchor="middle">S</text>
+<text x="61" y="1491" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="start">Candidate A</text>
+<text x="61" y="1509" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">Window support</text>
+<rect x="205" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="223.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="208" y="1513" width="30" height="6" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="205" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="250" y="1475" width="36" height="23" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="268.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">E</text>
+<rect x="253" y="1513" width="30" height="6" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="250" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="295" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="313.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">L</text>
+<rect x="298" y="1507" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="295" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="340" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="358.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">W</text>
+<rect x="343" y="1507" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="340" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="385" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="403.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="388" y="1501" width="30" height="18" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="385" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="430" y="1475" width="36" height="23" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="448.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="433" y="1507" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="430" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="475" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="493.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="478" y="1507" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="475" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="520" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="538.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">N</text>
+<rect x="523" y="1507" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="520" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="565" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="583.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">Q</text>
+<rect x="568" y="1513" width="30" height="6" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="565" y="1521" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="610" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="628.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">E</text>
+<rect x="610" y="1521" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="655" y="1475" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="673.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">F</text>
+<rect x="655" y="1521" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="700" y="1475" width="36" height="23" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="718.0" y="1491.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">T</text>
+<rect x="700" y="1521" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<line x1="205" y1="1519" x2="736" y2="1519" stroke="#AABCC7" stroke-width="0.7"/>
+<text x="61" y="1548" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="start">Candidate B</text>
+<text x="61" y="1566" font-family="Noto Sans, sans-serif" font-size="12" font-weight="400" fill="#526777" text-anchor="start">Window support</text>
+<rect x="205" y="1532" width="36" height="23" rx="4" fill="#D5DBDF" stroke="none" stroke-width="1"/>
+<text x="223.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">V</text>
+<rect x="205" y="1578" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="250" y="1532" width="36" height="23" rx="4" fill="#D5DBDF" stroke="none" stroke-width="1"/>
+<text x="268.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">A</text>
+<rect x="250" y="1578" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="295" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="313.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">L</text>
+<rect x="298" y="1570" width="30" height="6" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="295" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="340" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="358.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">W</text>
+<rect x="343" y="1564" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="340" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="385" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="403.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="388" y="1558" width="30" height="18" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="385" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="430" y="1532" width="36" height="23" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="448.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">K</text>
+<rect x="433" y="1558" width="30" height="18" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="430" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="475" y="1532" width="36" height="23" rx="4" fill="#D5DBDF" stroke="none" stroke-width="1"/>
+<text x="493.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">A</text>
+<rect x="478" y="1558" width="30" height="18" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="475" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="520" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="538.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">N</text>
+<rect x="523" y="1564" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="520" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="565" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="583.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">Q</text>
+<rect x="568" y="1564" width="30" height="12" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="565" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="610" y="1532" width="36" height="23" rx="4" fill="#D5DBDF" stroke="none" stroke-width="1"/>
+<text x="628.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#18354A" text-anchor="middle">G</text>
+<rect x="613" y="1570" width="30" height="6" rx="1" fill="#397FA9" stroke="none" stroke-width="1"/>
+<rect x="610" y="1578" width="36" height="5" rx="1" fill="#117D70" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="655" y="1532" width="36" height="23" rx="4" fill="#397FA9" stroke="none" stroke-width="1"/>
+<text x="673.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">Y</text>
+<rect x="655" y="1578" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<rect x="700" y="1532" width="36" height="23" rx="4" fill="#117D70" stroke="none" stroke-width="1"/>
+<text x="718.0" y="1548.6" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="white" text-anchor="middle">S</text>
+<rect x="700" y="1578" width="36" height="5" rx="1" fill="white" stroke="#C3D6D0" stroke-width="0.6"/>
+<line x1="205" y1="1576" x2="736" y2="1576" stroke="#AABCC7" stroke-width="0.7"/>
+<text x="833" y="1412" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#173D5D" text-anchor="start">User-defined comparison panel</text>
+<text x="833" y="1438" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">Select exact protein records and</text>
+<text x="833" y="1459" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">offsets in a TSV manifest.</text>
+<text x="833" y="1493" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#18354A" text-anchor="start">• Common immunogen coordinates</text>
+<text x="833" y="1515" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#18354A" text-anchor="start">• Shared support scale</text>
+<text x="833" y="1537" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#18354A" text-anchor="start">• Signed per-residue BLOSUM62</text>
+<text x="833" y="1559" font-family="Noto Sans, sans-serif" font-size="14" font-weight="400" fill="#18354A" text-anchor="start">• Coverage and similarity tracks</text>
+<rect x="833" y="1572" width="12" height="15" rx="2" fill="#DBE5E9" stroke="#A6B9C3" stroke-width="0.6"/>
+<line x1="836" y1="1578" x2="842" y2="1578" stroke="#728B99" stroke-width="1"/>
+<line x1="836" y1="1581" x2="842" y2="1581" stroke="#728B99" stroke-width="1"/>
+<text x="853" y="1585" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="400" fill="#526777" text-anchor="start">register_plot.svg</text>
+<text x="50" y="1620" font-family="Noto Sans, sans-serif" font-size="15" font-weight="700" fill="#173D5D" text-anchor="start">Vector output + panel summary + SHA-256 metadata. Plotting does not rescan or re-rank candidates.</text>
+<rect x="25" y="1647" width="1150" height="231" rx="12" fill="#F7FAFA" stroke="#B4C5CC" stroke-width="1.2"/>
+<text x="44" y="1676" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" fill="#173D5D" text-anchor="start">Seven-proteome benchmark audit</text>
+<rect x="45" y="1689" width="264" height="69" rx="8" fill="#E6F3EF" stroke="none" stroke-width="1"/>
+<text x="177" y="1719" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#117D70" text-anchor="middle">313,150</text>
+<text x="177" y="1742" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="middle">protein records</text>
+<rect x="327" y="1689" width="264" height="69" rx="8" fill="#E6F3EF" stroke="none" stroke-width="1"/>
+<text x="459" y="1719" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#117D70" text-anchor="middle">41.04 billion</text>
+<text x="459" y="1742" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="middle">observed comparisons</text>
+<rect x="609" y="1689" width="264" height="69" rx="8" fill="#E6F3EF" stroke="none" stroke-width="1"/>
+<text x="741" y="1719" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#117D70" text-anchor="middle">192,165</text>
+<text x="741" y="1742" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="middle">retained windows</text>
+<rect x="891" y="1689" width="264" height="69" rx="8" fill="#E6F3EF" stroke="none" stroke-width="1"/>
+<text x="1023" y="1719" font-family="Noto Sans, sans-serif" font-size="27" font-weight="700" fill="#117D70" text-anchor="middle">34,982</text>
+<text x="1023" y="1742" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="middle">reconstructed registers</text>
+<text x="45" y="1783" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#173D5D" text-anchor="start">Reproducibility</text>
+<text x="192" y="1783" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#526777" text-anchor="start">Input and output hashes • versioned scripts • deterministic retention • recorded seed and parameters</text>
+<rect x="45" y="1796" width="1110" height="63" rx="8" fill="#FFF3DD" stroke="#E9D3AA" stroke-width="1"/>
+<text x="61" y="1820" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700" fill="#845B21" text-anchor="start">Scientific scope</text>
+<text x="210" y="1820" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">Sequence-based candidate discovery; empirical p-values are not antibody-binding probabilities.</text>
+<text x="61" y="1843" font-family="Noto Sans, sans-serif" font-size="15" font-weight="400" fill="#18354A" text-anchor="start">Window support depends on overlapping windows and top-K retention. Register fingerprints are descriptive.</text>
+<text x="600" y="1871" font-family="Noto Sans, sans-serif" font-size="13" font-weight="400" fill="#526777" text-anchor="middle">EPIC v0.2.0 development milestone  •  IBAM project  •  27 Dec 2026  •  Schematic sequences and tracks</text>
+</svg>

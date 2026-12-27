@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use EPIC in your research, please cite this software."
+title: "EPIC — Epitope Proteome Interrogation and Comparison"
+type: software
+authors:
+  - family-names: Friis
+    given-names: Thor Einar
+    orcid: "https://orcid.org/0000-0002-4132-4912"
+version: 0.2.0-beta.1
+license: MIT
+keywords:
+  - bioinformatics
+  - proteomics
+  - epitope
+  - immunogen
+  - sequence analysis
+  - BLOSUM62
+  - permutation testing
+  - comparative genomics

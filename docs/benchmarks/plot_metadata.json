@@ -1,0 +1,134 @@
+{
+  "plot_version": "0.2.0",
+  "plot_script_sha256": "545379fed305e80c6d9912e8bea314832afd91533a23db8a1f1cf3ad421609e9",
+  "panel_sha256": "a31cfdbff0df0ae63dcb58eeb8470b85eea0de9c3105178ad8de997041af4860",
+  "immunogen": "YKDQPYLWARLDRKPNKQAEKRFKNFLHS",
+  "common_window_support_scale_max": 96,
+  "selection_scope": "User-supplied register panel; descriptive comparison only",
+  "entries": [
+    {
+      "selection": {
+        "run_dir": "../results/Palythoa_caribaeorum_registers_v0.2.0",
+        "protein_record": "21643",
+        "protein_id": "s0014.g448.t1.p1",
+        "register_offset": "64",
+        "label": "P. caribaeorum - full-length IBAM"
+      },
+      "source": {
+        "register_metadata_sha256": "ea45f6f92e59a28ac9bb5905e4d79c9fd2c430efa9fd037083389cbbf9a3dbc9",
+        "register_script_sha256": "eca8d179569d89ff8cb4ed22de1376c0d5ed326daae9e6c7cc228163c75f0650",
+        "source_matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+        "source_window_lengths": [
+          5,
+          15
+        ],
+        "source_top_per_length_per_metric": 1000,
+        "scientific_output_sha256": {
+          "register_residues.tsv": "01910a3fea0e6aa4f161d9171a238d29cb3c9a9e4bd7cdd101d5ef4d9d2027a9",
+          "register_summary.tsv": "9ad9976f106deba35abc399ca4260f0801367540ef7301ddc0d15fe6fa0f96fa"
+        },
+        "dataset_label": "Palythoa_caribaeorum_Zenodo_19061252"
+      }
+    },
+    {
+      "selection": {
+        "run_dir": "../results/Palythoa_mizigama_registers_v0.2.0",
+        "protein_record": "5581",
+        "protein_id": "c0105.g007.t1.p1",
+        "register_offset": "64",
+        "label": "P. mizigama - full-length IBAM"
+      },
+      "source": {
+        "register_metadata_sha256": "15e9eb1dda2c2f0208c0645d2d11b3f26440b34398f731b0d98fea705867726d",
+        "register_script_sha256": "eca8d179569d89ff8cb4ed22de1376c0d5ed326daae9e6c7cc228163c75f0650",
+        "source_matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+        "source_window_lengths": [
+          5,
+          15
+        ],
+        "source_top_per_length_per_metric": 1000,
+        "scientific_output_sha256": {
+          "register_residues.tsv": "d86f7500037cb798828fe0f9039ab025f5a1f804052b1b844421b92a97d8eb5d",
+          "register_summary.tsv": "d262eb8abfd5787716f9b546ede6b8f8dcce8320ffab230a7f4dcdd31962bdd0"
+        },
+        "dataset_label": "Palythoa_mizigama_Zenodo_19061252"
+      }
+    },
+    {
+      "selection": {
+        "run_dir": "../results/Palythoa_umbrosa_registers_v0.2.0",
+        "protein_record": "20350",
+        "protein_id": "c1025.g5.t1.p1",
+        "register_offset": "64",
+        "label": "P. umbrosa - full-length IBAM"
+      },
+      "source": {
+        "register_metadata_sha256": "262bf046e901fc720d6f05de0815111b95829e8a9bc832b3d956b8c50c99b057",
+        "register_script_sha256": "eca8d179569d89ff8cb4ed22de1376c0d5ed326daae9e6c7cc228163c75f0650",
+        "source_matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+        "source_window_lengths": [
+          5,
+          15
+        ],
+        "source_top_per_length_per_metric": 1000,
+        "scientific_output_sha256": {
+          "register_residues.tsv": "b12014fcc3b92e032277b4c0bb1d8c52c7471e89193b55258a94fd8fafba638d",
+          "register_summary.tsv": "2134846a1d0e0b83c9d3aafb5ae2b8b0d43928614d4f07a17efa0b64ddb4a8ed"
+        },
+        "dataset_label": "Palythoa_umbrosa_Zenodo_19061252"
+      }
+    },
+    {
+      "selection": {
+        "run_dir": "../results/Palythoa_caribaeorum_registers_v0.2.0",
+        "protein_record": "21642",
+        "protein_id": "s0014.g447.t1.p1",
+        "register_offset": "64",
+        "label": "P. caribaeorum - partial homolog"
+      },
+      "source": {
+        "register_metadata_sha256": "ea45f6f92e59a28ac9bb5905e4d79c9fd2c430efa9fd037083389cbbf9a3dbc9",
+        "register_script_sha256": "eca8d179569d89ff8cb4ed22de1376c0d5ed326daae9e6c7cc228163c75f0650",
+        "source_matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+        "source_window_lengths": [
+          5,
+          15
+        ],
+        "source_top_per_length_per_metric": 1000,
+        "scientific_output_sha256": {
+          "register_residues.tsv": "01910a3fea0e6aa4f161d9171a238d29cb3c9a9e4bd7cdd101d5ef4d9d2027a9",
+          "register_summary.tsv": "9ad9976f106deba35abc399ca4260f0801367540ef7301ddc0d15fe6fa0f96fa"
+        },
+        "dataset_label": "Palythoa_caribaeorum_Zenodo_19061252"
+      }
+    },
+    {
+      "selection": {
+        "run_dir": "../results/Palythoa_umbrosa_registers_v0.2.0",
+        "protein_record": "6017",
+        "protein_id": "c0114.g25.t1.p1",
+        "register_offset": "237",
+        "label": "P. umbrosa - calretinin-like"
+      },
+      "source": {
+        "register_metadata_sha256": "262bf046e901fc720d6f05de0815111b95829e8a9bc832b3d956b8c50c99b057",
+        "register_script_sha256": "eca8d179569d89ff8cb4ed22de1376c0d5ed326daae9e6c7cc228163c75f0650",
+        "source_matrix_sha256": "9b2ded231b0a76ede40547b504b71e9f20f8f629dc8b0b534311d2d952c97721",
+        "source_window_lengths": [
+          5,
+          15
+        ],
+        "source_top_per_length_per_metric": 1000,
+        "scientific_output_sha256": {
+          "register_residues.tsv": "b12014fcc3b92e032277b4c0bb1d8c52c7471e89193b55258a94fd8fafba638d",
+          "register_summary.tsv": "2134846a1d0e0b83c9d3aafb5ae2b8b0d43928614d4f07a17efa0b64ddb4a8ed"
+        },
+        "dataset_label": "Palythoa_umbrosa_Zenodo_19061252"
+      }
+    }
+  ],
+  "scientific_output_sha256": {
+    "panel_summary.tsv": "840a00b44b19435812adbfe43015b3cbefc6422c6b5a9d12d3729569f000f43e",
+    "register_plot.svg": "0e44ca2762f8533ca6b410a07e34bc99610df8bc6686dc66a64b91e5a0767943"
+  }
+}
